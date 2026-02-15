@@ -1,0 +1,12 @@
+# Node
+node_modules/
+npm-debug.log
+.env
+package-lock.json
+
+# OS
+.DS_Store
+
+# Build
+dist/
+build/
